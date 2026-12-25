@@ -1,4 +1,4 @@
-const CACHE="prayer-v2";
+const CACHE="prayer-v4";
 const FILES=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)));self.skipWaiting()});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith("prayer-")&&n!==CACHE).map(n=>caches.delete(n)))).then(()=>clients.claim())));
