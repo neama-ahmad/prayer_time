@@ -83,7 +83,7 @@ function tick(){
   const all=[-1,0,1].flatMap(o=>times(y,m,d+o).map((t,i)=>({t,i}))).filter(p=>p.t>now).sort((a,b)=>a.t-b.t);
   const nx=all[0];
   $("place").textContent=loc[0];
-  $("date").textContent=fmt(now,{weekday:"long"},"ar-SA")+" - "+fmt(now,{day:"numeric",month:"long",year:"numeric"},"ar-SA-u-ca-islamic-umalqura-nu-latn")+"\n"+fmt(now,{day:"numeric",month:"long",year:"numeric"},"ar-EG-u-nu-latn")+" م";
+  $("date").textContent=fmt(now,{weekday:"long"},"ar-SA")+" - "+fmt(now,{day:"numeric",month:"long",year:"numeric"},"ar-SA-u-ca-islamic-umalqura-nu-latn")+"\r\n"+fmt(now,{day:"numeric",month:"long",year:"numeric"},"ar-EG-u-nu-latn")+" م";
   $("clock").textContent="الساعة الآن"+"\u00a0\u00a0\u00a0"+fmt(now,{hour:"numeric",minute:"2-digit",second:"2-digit"});
   if(nx){
     const s=Math.ceil((nx.t-now)/1000);
