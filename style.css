@@ -14,7 +14,7 @@ h1{font:1.2rem "Flat",sans-serif;color:#e8bd62;padding:6px;}
 #next{font:0.98rem "Flat",sans-serif;padding-top:20px}
 #clock{ font-size: 1.1rem; color: #fff;}
 #count{font-size:1.5rem;color:var(--gold);direction:ltr;font-variant-numeric:tabular-nums}
-header p{font-size:.98rem;text-wrap:wrap;}
+#date{font-size:.98rem; padding: 6px 12px;}
 ul{list-style:none;background:var(--card);border-radius:5px;margin:12px 0;overflow:hidden;}
 li{display:flex;justify-content:space-between;padding:13px 18px;border-bottom:1px solid var(--line);font-size:1.15rem}
 li:last-child{border:0}
