@@ -60,7 +60,7 @@ function tick(){
     $("next").textContent="باقي على "+NAMES[nx.i];
     $("count").textContent=[s/3600,s/60%60,s%60].map(v=>String(Math.floor(v)).padStart(2,"0")).join(":");
   }
-  $("list").innerHTML=today.map((t,i)=>`<li class="${nx&&nx.t===t?"on":""}"><span>${NAMES[i]}</span><span>${fmt(t,{hour:"numeric",minute:"2-digit"})}</span></li>`).join("");
+  $("list").innerHTML=today.map((t,i)=>`<li class="${nx&&nx.i===i?"on":""}"><span>${NAMES[i]}</span><span>${fmt(t,{hour:"numeric",minute:"2-digit"})}</span></li>`).join("");
 }
 function save(){try{localStorage.setItem("pt",JSON.stringify({loc,method}))}catch(e){}}
 
